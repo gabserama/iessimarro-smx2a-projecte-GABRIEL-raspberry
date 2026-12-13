@@ -81,6 +81,10 @@ La documentació se organitza en les carpetes seguents:
 - evidencies/: evidències del projecte.
 - proves/: documentació de les proves.
 
+![Tauler Kanban del projecte](figures/kanban.png)
+
+*Figura 1. Tauler Kanban del projecte.*
+
 ## 5.5 Planificació de la memòria
 
 La redacció de la memòria correspon a la fita M3 i es divideix en dos lliuraments.
