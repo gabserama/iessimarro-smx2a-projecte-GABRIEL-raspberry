@@ -6,16 +6,16 @@ Per a comprovar que el servidor funciona correctament es faran diferents proves 
 
 | Prova | Requeriment | Procediment | Resultat esperat | Resultat obtingut |
 |---|---|---|---|---|
-| P-01 | RQ-01 | Encendre la Raspberry Pi | Arranca correctament | Pendent |
-| P-02 | RQ-02 | Reiniciar i comprovar el disc | El disc es munta automaticament | Pendent |
-| P-03 | RQ-03 | Comprovar les actualitzacions | Sistema actualitzat | Pendent |
-| P-04 | RQ-04 | Connectar per SSH desde un ordinador | Connexio correcta | Pendent |
-| P-05 | RQ-05 | Accedir a Samba desde un ordinador | Es pot accedir a les carpetes | Pendent |
-| P-06 | RQ-06 | Provar el acces amb dos usuaris | Permisos correctes i acces bloquejat als usuaris no autoritzats | Pendent |
-| P-07 | RQ-07 | Comprovar que cron i rsync funcionen | Copia diaria correcta | Pendent |
-| P-08 | RQ-08 | Recuperar un arxiu de prova | Arxiu recuperat correctament | Pendent |
-| P-09 | RQ-09 | Comprovar les regles de UFW | Nomes es permeten les connexions autoritzades | Pendent |
-| P-10 | RQ-10 | Comprovar les claus SSH i els permisos | Acces segur i permisos limitats | Pendent |
+| P-01 | RQ-01 | Encendre la Raspberry Pi | Arranca correctament | Pendent d’execució |
+| P-02 | RQ-02 | Reiniciar i comprovar el disc | El disc es munta automaticament | Pendent d’execució |
+| P-03 | RQ-03 | Comprovar les actualitzacions | Sistema actualitzat | Pendent d’execució |
+| P-04 | RQ-04 | Connectar per SSH desde un ordinador | Connexio correcta | Pendent d’execució |
+| P-05 | RQ-05 | Accedir a Samba desde un ordinador | Es pot accedir a les carpetes | Pendent d’execució |
+| P-06 | RQ-06 | Provar el acces amb dos usuaris | Permisos correctes i acces bloquejat als usuaris no autoritzats | Pendent d’execució |
+| P-07 | RQ-07 | Comprovar que cron i rsync funcionen | Copia diaria correcta | Pendent d’execució |
+| P-08 | RQ-08 | Recuperar un arxiu de prova | Arxiu recuperat correctament | Pendent d’execució |
+| P-09 | RQ-09 | Comprovar les regles de UFW | Nomes es permeten les connexions autoritzades | Pendent d’execució |
+| P-10 | RQ-10 | Comprovar les claus SSH i els permisos | Acces segur i permisos limitats | Pendent d’execució |
 
 *Taula. Pla de proves i validacio dels requeriments.*
 
