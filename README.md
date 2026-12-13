@@ -39,8 +39,7 @@ Raspberry Pi que cobrisca aquestes necessitats de manera segura.
 | 3 · Activitats | [fitxes/](documents/fitxes/) | Pendent |
 | 4 · Cronograma | cronograma.md | Pendent |
 | 5 · Metodologia | metodologia.md | Pendent |
-| 6 · Avaluació | memoria/ | Pendent |
-
+| 6 · Memòria | [documents/memoria/](documents/memoria/) | Lliurada |
 ## Seguiment
 
 - Tauler Kanban: https://github.com/users/gabserama/projects/2/views/1
