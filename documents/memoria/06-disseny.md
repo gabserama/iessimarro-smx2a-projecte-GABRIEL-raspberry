@@ -44,9 +44,11 @@ El servidor es posara en un lloc amb bona ventilacio i prop del router per a fac
 
 El planol mostra com podria estar distribuit el local. Les mesures i la posicio dels mobles son aproximades, ja que encara no tenim les mesures reals.
 
+![Plànol de distribució](../planols/planol-distribucio.png)
+
 *Figura 2. Planol de distribucio proposada del local.*
 
-Fitxer editable del planol
+[Fitxer editable del plànol](../planols/planol-distribucio.drawio)
 
 ## 6.4. Esquema logic de la xarxa
 
@@ -63,9 +65,11 @@ La xarxa local permetra que els ordinadors de la associacio es puguen comunicar 
 
 El servidor tindra una IP fixa per a poder accedir als arxius compartits i controlar-lo a distancia mes facilment.
 
+![Esquema lògic de la xarxa](../planols/esquema-xarxa.png)
+
 *Figura 3. Esquema logic de la xarxa proposada.*
 
-Fitxer editable del esquema
+[Fitxer editable de l'esquema](../planols/esquema-xarxa.drawio)
 
 ## 6.5. Especificacions tecniques
 

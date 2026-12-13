@@ -55,7 +55,7 @@ Els preus dels components es van buscar en les següents tendes:
 
 En el següent document es pot vore el pressupost complet i de quina tenda es cada component.
 
-Pressupost original del projecte
+[Pressupost original del projecte](../pressupost.md)
 
 ## 7.5. Valoracio economica
 
