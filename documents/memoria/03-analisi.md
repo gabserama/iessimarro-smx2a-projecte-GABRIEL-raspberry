@@ -1,4 +1,4 @@
-# 3. Analisi de la situació inicial i requeriments
+# 3. Anàlisi de la situació inicial i requeriments
 
 ## 3.1 Estat de partida
 
@@ -59,3 +59,7 @@ Estes limitacions s'han de tindre en compte a l'hora de triar els components, el
 L'analisi es basa en la documentació que s'ha fet en les fases anteriors del projecte. Com el projecte correspon a l'etiqueta p4-fase4, encara no s'ha comprovat fisicament la instal·lació.
 
 Les dimensions del local, la quantitat real de dades i les caracteristiques de la xarxa es comprovaran abans de muntar el servidor.
+
+El plànol de la situació inicial està pendent
+de elaboració i se incorporarà al apartat de disseny
+de la solució.
