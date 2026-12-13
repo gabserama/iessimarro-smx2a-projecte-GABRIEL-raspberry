@@ -46,3 +46,10 @@ Abast: p4-fase4 (mode previsió)
 | Incidències bug | 10. Incidències | Pendent de comprovar. |
 
 
+## Relació d'annexos
+
+- Annex A: [Document de Repte](../document-repte.md).
+- Annex B: [Fitxes de les activitats A1 a A9](../fitxes/).
+- Annex C: Configuracions tècniques pendents d'execució.
+- Annex E: [Plànols i esquema de xarxa](../planols/).
+- Annex F: Diari de grup i seguiment del projecte en GitHub.
